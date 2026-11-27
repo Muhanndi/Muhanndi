@@ -1,16 +1,26 @@
-## Hi there 👋
+# Muhannd Ibrahim
 
-<!--
-**Muhanndi/Muhanndi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support Professional | Arabic Language Technology | Open Source
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a professional background in IT support and a growing interest in Python, computational linguistics, and open-source software.
+
+## Current Focus
+
+- Python programming and practical automation
+- Arabic computational linguistics
+- Lexical semantics and corpus analysis
+- Technical documentation and terminology
+
+## Lisani Labs — مختبرات لساني
+
+An independent research initiative exploring computational approaches to the Arabic language, with a focus on lexical semantics and corpus-based methods.
+
+Website: https://lisanilabs.pages.dev
+
+## Open Source
+
+Interested in contributing to Arabic technical documentation, translation, linguistic review, and terminology consistency.
+
+I value clear documentation, practical solutions, and collaborative learning.
